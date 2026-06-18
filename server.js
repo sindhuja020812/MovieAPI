@@ -29,7 +29,9 @@ const movieRoutes=require("./routes/movieRoutes");
 app.use("/api/auth",authRoutes);
 
 app.use("/api/movies",movieRoutes);
-
+app.get("/", (req, res) => {
+  res.send("🌿 GhibliVerse Backend Running");
+});
 app.listen(PORT, () => {
   console.log(`Server running on ${PORT}`);
 });
